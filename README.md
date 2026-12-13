@@ -18,3 +18,5 @@ The notebooks in this repository include course-provided lecture material and ho
 ## My portfolio
 
 For my applied analytics projects, see my [Data Analytics Portfolio](https://github.com/AK3897/Data-Analysis-Projects).
+
+My applied GCI World projects include customer churn analysis and credit default prediction. I document them as case studies in the portfolio rather than presenting course-provided notebooks as independent projects.
